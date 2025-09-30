@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body class="min-h-screen flex items-center justify-center bg-[#2C3E50] text-white">
+	<div class="max-w-md w-full">
+		<div class="card bg-[#34495E] border border-gray-600 flex flex-col items-center p-5 rounded-lg shadow-lg">
+			<h1 class="text-2xl font-semibold mb-4">Weather App</h1>
+			<div class="input-container flex items-stretch mt-4 space-x-3 w-full">
+				<!-- Input Field -->
+				<input type="text" id="city-input"
+					class="flex-1 p-3 bg-[#2C3E50] border border-gray-500 text-white placeholder-gray-400 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#2980B9] focus:border-[#2980B9] transition duration-300"
+					placeholder="Enter City...">
+				<!-- Button -->
+				<button id="get-weather-btn"
+					class="font-medium cursor-pointer p-3 bg-purple-800 hover:bg-purple-700 active:bg-purple-900 text-white rounded-lg transition duration-300">
+					Get Weather
+				</button>
+			</div>
+			<div id="weather-info"
+				class="hidden mt-6 text-center w-full bg-[#2C3E50] border border-gray-500 rounded-xl shadow-lg p-6">
+				<h2 id="city-name" class="text-2xl font-bold text-[#F1C40F] tracking-wide mb-2">
+				</h2>
+				<p id="temperature" class="text-xl font-semibold text-[#1ABC9C] mb-1">
+				</p>
+				<p id="description" class="text-lg italic text-gray-300">
+				</p>
+			</div>
+
+			<p id="error-message" class="hidden mt-3 text-red-800 font-bold text-xl">
+				City not found.Please try again.
+			</p>
+		</div>
+	</div>
+	<script src="./script.js"></script>
+</body>
+
+</html>
